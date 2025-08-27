@@ -1,0 +1,5 @@
+nome = input("Digite seu nome: ")
+idade = int(input("Digite sua idade: "))
+altura = float(input("Digite sua altura: "))
+peso = float(input("Digite seu peso em kg: "))
+print(nome, "tem" ,idade, "anos" , ",", altura,"m de altura", "e pesa", peso, "kg")
